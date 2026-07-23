@@ -18,6 +18,7 @@ public class School {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private long id;
     private  String name;
+    private int count;
 
     @OneToMany(mappedBy = "school", cascade = CascadeType.ALL)
     private List<Student> students;
